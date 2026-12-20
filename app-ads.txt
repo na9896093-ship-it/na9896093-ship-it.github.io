@@ -1,0 +1,8 @@
+# app-ads.txt for CAR RACING X
+# PLACEHOLDER — replace pub-XXXXXXXXXXXXXXXX with your real AdMob Publisher ID
+# before enabling production ads and before publishing the store listing website.
+#
+# Format: <advertising system domain>, <publisher account ID>, <relationship>, <certification authority ID>
+# Google AdMob (TAG CA ID: f08c47fec0942fa0)
+
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
